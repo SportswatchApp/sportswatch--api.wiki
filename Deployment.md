@@ -1,0 +1,3 @@
+## Deployments scripts
+
+`/etc/deployments/`
